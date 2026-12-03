@@ -1,4 +1,4 @@
-﻿# 实践课 4：Pi Agent 的模型调用与运行流程
+# 实践课 4：Pi Agent 的模型调用与运行流程
 
 - 姓名：马轩
 - 班级：软件一班
@@ -215,4 +215,10 @@ Agent 请求模型
 - 直接问答只触发一次模型请求，不调用工具。
 - 读取文件触发一次工具调用，共两次模型请求。
 - 工具结果进入下一轮模型上下文，模型才能看到 `P4-MAXUAN-2026`。
+
+## 六、提交信息
+
+- 小组仓库：https://github.com/RoxyOS-i/pi-hunnu-2026
+- 个人报告仓库：https://github.com/RoxyMax1173/pi-agent-assignment-04
+- 课程 Issue：https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/522
 
